@@ -1,0 +1,41 @@
+/* Çocuğu İzle Podcast — montessoriokulu.com'a özgü düzen ve renkler */
+:root{
+  --pc-kart:#1C1C31; --pc-kart-yazi:#FFFFFF; --pc-ikinci:#B9B9CC; --pc-etiket:#E3B55A;
+  --pc-vurgu:#F4857A; --pc-vurgu-yazi:#1C1C31;
+  --pc-platform:linear-gradient(180deg,#3B3B57 0%,#2A2A43 100%); --pc-platform-yazi:#D9D9E6;
+  --pc-platform-logo:linear-gradient(135deg,#B4B4C8 0%,#6E6E88 100%);
+  --pc-cizgi:rgba(34,34,58,.1); --pc-soluk:#4A4A66; --pc-kat:#A8443A; --pc-sayfa-kart:#FFFFFF;
+  --pc-baslik-font:'Fraunces',serif; --pc-govde-font:'Manrope',sans-serif;
+}
+/* ana sayfa modülü */
+.podcast-modul .pm-izgara{display:flex;flex-wrap:wrap;gap:40px 56px;align-items:flex-start}
+.pm-sol{flex:1 1 440px;min-width:0}
+.pm-sag{flex:1 1 380px;min-width:0;padding-top:8px}
+.pm-baslik{display:flex;align-items:center;gap:16px}
+.pm-baslik .baslik-2{margin:0}
+.pm-can,.pd-can{flex:none;width:68px;height:68px}
+.podcast-modul .govde{margin:10px 0 24px}
+.pm-sag-bas{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.pm-sag-bas h3{margin:0;font:600 22px var(--pc-baslik-font)}
+.pm-sag-bas a,.pd-tumu{font:800 14px var(--pc-govde-font);color:var(--somon-k,#D9655A);text-decoration:none}
+.pm-sag .pc-liste{margin-top:12px}
+/* kitaplık: blog + podcast kartı */
+a.kitap-bag{color:inherit;text-decoration:none;display:block}
+a.kitap-bag:hover .kitap-ad{text-decoration:underline}
+.kitap-meta b.yeni{background:#DEEBDE;color:#3F6B41;padding:2px 8px;border-radius:10px;font-size:11px}
+/* podcast sayfası */
+.pd-ust{padding:56px 0 40px}
+.pd-izgara{display:flex;flex-wrap:wrap;gap:36px 56px;align-items:center}
+.pd-sol{flex:1 1 420px;min-width:0}
+.pd-sag{flex:1 1 440px;min-width:0}
+.pd-ad{display:flex;align-items:center;gap:16px}
+.pd-h1{margin:0}
+.pd-aciklama{margin-top:14px;max-width:560px}
+.pd-bolumler{padding:24px 0 72px}
+.pd-not{margin-top:18px;font-size:14px;color:var(--pc-soluk)}
+/* bölüm sayfası */
+.pd-imza{margin:14px 0 0;font-size:14px;color:var(--pc-soluk);font-weight:600}
+.pd-dinle{margin:26px 0 8px}
+.pd-dinle-etiket{margin:0 0 10px;font:800 11px var(--pc-govde-font);letter-spacing:.12em;color:var(--pc-kat)}
+.pd-diger{padding:8px 0 64px}
+.m-govde h2 .pc-baslik-dinle{font-family:var(--pc-govde-font);font-weight:700;letter-spacing:0}

@@ -1,0 +1,89 @@
+/* Podcast oynatıcısı — ortak stiller. Renkler siteye göre değişkenlerle gelir (site stil dosyasında :root). */
+.pc-kart{padding:24px;border-radius:24px;background:var(--pc-kart);color:var(--pc-kart-yazi);box-shadow:0 18px 40px -24px rgba(0,0,0,.45)}
+.pc-ust{display:flex;align-items:center;gap:18px}
+.pc-ikon{flex:none;width:88px;height:88px;border-radius:16px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.pc-ikon svg{width:70%;height:70%}
+.pc-bilgi{flex:1;min-width:0}
+.pc-etiket{font:800 11px var(--pc-govde-font);letter-spacing:.1em;color:var(--pc-etiket)}
+.pc-baslik{margin-top:4px;font:600 21px/1.25 var(--pc-baslik-font)}
+.pc-kim{margin-top:4px;font-size:13px;color:var(--pc-ikinci)}
+.pc-oynat{flex:none;width:60px;height:60px;border:0;border-radius:30px;background:var(--pc-vurgu);color:var(--pc-vurgu-yazi);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .15s}
+.pc-oynat:hover{transform:scale(1.05)}
+.pc-oynat svg,.pc-mini-oynat svg{width:24px;height:24px}
+.pc-ilerleme{-webkit-appearance:none;appearance:none;display:block;width:100%;height:16px;margin:14px 0 0;background:transparent;cursor:pointer;--dolu:0%}
+.pc-ilerleme::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:linear-gradient(to right,var(--pc-vurgu) var(--dolu),rgba(255,255,255,.16) var(--dolu))}
+.pc-ilerleme::-moz-range-track{height:4px;border-radius:2px;background:rgba(255,255,255,.16)}
+.pc-ilerleme::-moz-range-progress{height:4px;border-radius:2px;background:var(--pc-vurgu)}
+.pc-ilerleme::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;margin-top:-5px;border-radius:50%;background:var(--pc-vurgu);border:0}
+.pc-ilerleme::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--pc-vurgu);border:0}
+.pc-zaman{margin-top:4px;display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--pc-ikinci)}
+.pc-hiz{border:1px solid rgba(255,255,255,.18);background:transparent;color:var(--pc-ikinci);border-radius:12px;padding:2px 9px;font:700 11px var(--pc-govde-font);cursor:pointer}
+.pc-yazi-bag{color:var(--pc-etiket);font:700 13px var(--pc-govde-font);text-decoration:none}
+.pc-yazi-bag:hover{text-decoration:underline}
+.pc-takip{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.1)}
+.pc-takip-baslik{font:700 12px var(--pc-govde-font);color:var(--pc-ikinci)}
+.pc-platformlar{margin-top:10px;display:flex;flex-wrap:wrap;gap:8px}
+.pc-platform{height:34px;padding:0 12px 0 6px;border:1px solid rgba(255,255,255,.14);border-radius:17px;background:var(--pc-platform);color:var(--pc-platform-yazi);display:inline-flex;align-items:center;gap:7px;font:700 12px var(--pc-govde-font);text-decoration:none}
+.pc-platform .arti{width:22px;height:22px;border-radius:11px;background:rgba(255,255,255,.12);color:#fff;display:flex;align-items:center;justify-content:center;font:800 14px var(--pc-govde-font)}
+.pc-platform .logo{width:17px;height:17px;border-radius:5px;background:var(--pc-platform-logo)}
+.pc-platform[aria-disabled="true"]{opacity:.55;cursor:default}
+a.pc-platform:hover{border-color:rgba(255,255,255,.3)}
+/* bölüm satırları */
+.pc-liste{display:flex;flex-direction:column}
+.pc-satir{display:flex;align-items:center;gap:14px;padding:16px 6px;border:0;border-bottom:1px solid var(--pc-cizgi);background:transparent;text-align:left;font:inherit;color:inherit;width:100%}
+.pc-satir[hidden]{display:none}
+.pc-satir-sec{display:flex;align-items:center;gap:14px;flex:1;min-width:0;border:0;background:transparent;font:inherit;color:inherit;text-align:left;cursor:pointer;padding:0}
+.pc-satir-ikon{flex:none;width:52px;height:52px;border-radius:11px;display:flex;align-items:center;justify-content:center;position:relative}
+.pc-satir-ikon svg{width:70%;height:70%}
+.pc-satir-ikon::after{content:"";position:absolute;inset:0;border-radius:11px;background:rgba(0,0,0,.45) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8.5 5.5v13l10.5-6.5z' fill='white'/%3E%3C/svg%3E") center/22px no-repeat;opacity:0;transition:opacity .15s}
+.pc-satir-sec:hover .pc-satir-ikon::after,.pc-caliyor .pc-satir-ikon::after{opacity:1}
+.pc-caliyor .pc-satir-ikon::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='6.5' y='5' width='4' height='14' rx='1' fill='white'/%3E%3Crect x='13.5' y='5' width='4' height='14' rx='1' fill='white'/%3E%3C/svg%3E")}
+.pc-satir-metin{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.pc-satir-kat{font:800 10px var(--pc-govde-font);letter-spacing:.08em;color:var(--pc-kat);text-transform:uppercase}
+.pc-satir-ad{font-size:16px;font-weight:700;line-height:1.3}
+.pc-satir-ozet{font-size:14px;line-height:1.5;color:var(--pc-soluk)}
+.pc-satir-yazi{flex:none;font:700 13px var(--pc-govde-font);color:var(--pc-kat);text-decoration:none;white-space:nowrap}
+.pc-satir-yazi:hover{text-decoration:underline}
+.pc-secili .pc-satir-ad{color:var(--pc-kat)}
+.pc-bos{padding:16px 6px;font-size:14px;color:var(--pc-soluk)}
+/* süzgeç */
+.pc-filtreler{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 8px}
+.pc-filtre{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px 0 8px;border:1px solid var(--pc-cizgi);border-radius:20px;background:var(--pc-sayfa-kart,#fff);color:inherit;font:700 14px var(--pc-govde-font);cursor:pointer}
+.pc-filtre svg{width:26px;height:26px}
+.pc-filtre.hepsi{padding:0 16px}
+.pc-filtre.aktif{background:var(--pc-kart);color:var(--pc-kart-yazi);border-color:var(--pc-kart)}
+/* bölümleri dinle (yazı içinde) */
+.pc-kisimlar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.pc-kisim{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border:1px solid var(--pc-cizgi);border-radius:16px;background:var(--pc-sayfa-kart,#fff);color:inherit;font:700 12.5px var(--pc-govde-font);cursor:pointer}
+.pc-kisim::before{content:"";width:10px;height:10px;background:currentColor;clip-path:polygon(15% 0,100% 50%,15% 100%)}
+.pc-kisim:hover{border-color:var(--pc-kat);color:var(--pc-kat)}
+.pc-baslik-dinle{display:inline-flex;vertical-align:middle;margin-left:10px;height:26px;padding:0 10px;font-size:11.5px}
+.pc-dokum{margin-top:28px;border:1px solid var(--pc-cizgi);border-radius:16px;background:var(--pc-sayfa-kart,#fff);padding:4px 20px}
+.pc-dokum summary{cursor:pointer;padding:14px 0;font:700 15px var(--pc-govde-font)}
+.pc-dokum p{font-size:15px;line-height:1.7;margin:0 0 12px}
+.pc-dokum .pc-ara{font-size:12px;letter-spacing:.08em;font-weight:800;color:var(--pc-soluk)}
+/* mini çubuk */
+.pc-mini{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;justify-content:center;pointer-events:none}
+.pc-mini[hidden]{display:none}
+.pc-mini-ic{pointer-events:auto;width:100%;max-width:760px;display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:18px;background:var(--pc-kart);color:var(--pc-kart-yazi);box-shadow:0 14px 40px -12px rgba(0,0,0,.5)}
+.pc-mini-oynat{flex:none;width:44px;height:44px;border:0;border-radius:22px;background:var(--pc-vurgu);color:var(--pc-vurgu-yazi);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.pc-mini-oynat svg{width:20px;height:20px}
+.pc-mini-bilgi{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.pc-mini-ad{font:700 14px/1.25 var(--pc-govde-font);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pc-mini-zaman{font-size:11.5px;color:var(--pc-ikinci)}
+.pc-mini-cubuk{height:3px;border-radius:2px;background:rgba(255,255,255,.16);overflow:hidden}
+.pc-mini-cubuk span{display:block;height:3px;background:var(--pc-vurgu);width:0}
+.pc-mini-dugme{flex:none;width:40px;height:40px;border:0;background:transparent;color:var(--pc-kart-yazi);display:flex;align-items:center;justify-content:center;cursor:pointer;border-radius:20px}
+.pc-mini-dugme:hover{background:rgba(255,255,255,.08)}
+.pc-mini-dugme svg{width:22px;height:22px}
+.pc-mini-liste{flex:none;color:var(--pc-kart-yazi);font:700 13px var(--pc-govde-font);text-decoration:none;padding:0 6px}
+html.pc-mini-acik body{padding-bottom:84px}
+@media (max-width:560px){
+  .pc-kart{padding:18px;border-radius:20px}
+  .pc-ikon{width:64px;height:64px;border-radius:12px}
+  .pc-baslik{font-size:18px}
+  .pc-oynat{width:52px;height:52px}
+  .pc-mini-liste{display:none}
+  .pc-satir-yazi{display:none}
+}
+@media (prefers-reduced-motion:reduce){.pc-oynat{transition:none}}

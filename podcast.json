@@ -1,0 +1,22 @@
+{
+ "surum": 1,
+ "kaynak": "cocugu-izle",
+ "podcast": "Çocuğu İzle Podcast",
+ "site": "https://montessoriokulu.com",
+ "guncelleme": "2026-12-14T11:10:29+00:00",
+ "icerikler": [
+  {
+   "kod": "ci-001",
+   "tur": "blog+podcast",
+   "baslik": "Kelime Sayısı Değil, Karşılıklı Konuşma",
+   "ozet": "Çocuğun dil gelişiminde duyduğu kelime sayısından çok, konuşmanın gidip gelmesi önemli görünüyor. MIT ve Harvard'ın 2018 araştırması ve evde deneyebileceğiniz üç öneri.",
+   "kategori": "Montessori",
+   "yazar": "Emrah Bay",
+   "yayin": "2026-12-15T20:30:00+03:00",
+   "sayfa_url": "https://montessoriokulu.com/podcast/kelime-sayisi-degil-karsilikli-konusma",
+   "ses_url": null,
+   "sure_sn": 265,
+   "kapak_url": null
+  }
+ ]
+}

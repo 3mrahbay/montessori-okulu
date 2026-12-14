@@ -81,6 +81,7 @@ def ust_bar(kok, aktif="rehber"):
       <ul class="ust-linkler">
         <li><a href="{kok}topluluk.html"{a("topluluk")}>Topluluk</a></li>
         <li><a href="{kok}rehber.html"{a("rehber")}>Rehberler</a></li>
+        <li><a href="{kok}podcast.html"{a("podcast")}>Podcast</a></li>
         <li><a href="{kok}index.html#kitaplik">Kitaplık</a></li>
         <li><a href="{kok}index.html#seminerler">Seminerler</a></li>
         <li><a href="{kok}index.html#okul">Bir Çiçek Koleji</a></li>
@@ -94,7 +95,7 @@ def ust_bar(kok, aktif="rehber"):
   </div>
 </header>
 <div class="mobil-menu" id="mobilMenu">
-  <a href="{kok}topluluk.html">Topluluk</a><a href="{kok}rehber.html">Rehberler</a>
+  <a href="{kok}topluluk.html">Topluluk</a><a href="{kok}rehber.html">Rehberler</a><a href="{kok}podcast.html">Podcast</a>
   <a href="{kok}index.html#kitaplik">Kitaplık</a><a href="{kok}index.html#seminerler">Seminerler</a><a href="{kok}index.html#okul">Bir Çiçek Koleji</a>
   <div class="mobil-eylem"><a class="dugme dugme-hayalet" style="flex:1" href="{kok}uyelik.html">Giriş Yap</a><a class="dugme dugme-somon" style="flex:1" href="{kok}uyelik.html">Üye Ol</a></div>
 </div>'''
@@ -105,7 +106,7 @@ def alt_bilgi(kok):
   <div class="icerik">
     <div class="alt-taban" style="border-top:none;padding-top:0">
       <span class="alt-telif">© 2026 montessoriokulu.com — Bir Çiçek Koleji Anaokulu ailesinden</span>
-      <div class="alt-kardes"><a href="{kok}index.html">Ana sayfa</a> · <a href="{kok}topluluk.html">Topluluk</a> · <a href="{kok}rehber.html">Rehberler</a> ·
+      <div class="alt-kardes"><a href="{kok}index.html">Ana sayfa</a> · <a href="{kok}topluluk.html">Topluluk</a> · <a href="{kok}rehber.html">Rehberler</a> · <a href="{kok}podcast.html">Podcast</a> ·
         <a href="https://www.instagram.com/montessoriokulucom/" target="_blank" rel="noopener">Instagram</a></div>
     </div>
   </div>
@@ -287,8 +288,18 @@ try {{
     return sayfa
 
 
+def podcast_adresleri():
+    """Yayındaki podcast bölümleri (podcast_uret.py'nin ürettiği podcast.json'dan)."""
+    yol = KOK / "podcast.json"
+    if not yol.exists():
+        return []
+    veri = json.loads(yol.read_text(encoding="utf-8"))
+    return ["/podcast"] + [i["sayfa_url"].replace(SITE, "") for i in veri.get("icerikler", [])]
+
+
 def site_haritasi(yazilar):
     adresler = ["/", "/topluluk", "/rehber"] + [f"/rehber/{r}/{d['kisa_ad']}" for r, l in yazilar.items() for d in l]
+    adresler += podcast_adresleri()
     satirlar = "\n".join(f"  <url><loc>{SITE}{a}</loc><lastmod>{BUGUN}</lastmod></url>" for a in adresler)
     return f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{satirlar}\n</urlset>\n'
 

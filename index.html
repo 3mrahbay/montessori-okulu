@@ -56,6 +56,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="podcast/oynatici.css">
+<link rel="stylesheet" href="podcast/podcast.css">
 <style>
 /* ═══════════ TOKENS ═══════════ */
 :root{
@@ -408,6 +410,7 @@ footer{background:#15152A;color:#fff;padding:52px 0 26px}
       <ul class="ust-linkler">
         <li><a href="topluluk.html">Topluluk</a></li>
         <li><a href="rehber.html">Rehberler</a></li>
+        <li><a href="podcast.html">Podcast</a></li>
         <li><a href="#kitaplik">Kitaplık</a></li>
         <li><a href="#seminerler">Seminerler</a></li>
         <li><a href="#okul">Bir Çiçek Koleji</a></li>
@@ -427,6 +430,7 @@ footer{background:#15152A;color:#fff;padding:52px 0 26px}
 <div class="mobil-menu" id="mobilMenu">
   <a href="topluluk.html">Topluluk</a>
   <a href="rehber.html">Rehberler</a>
+  <a href="podcast.html">Podcast</a>
   <a href="#kitaplik" onclick="mobilMenuKapat()">Kitaplık</a>
   <a href="#seminerler" onclick="mobilMenuKapat()">Seminerler</a>
   <a href="#okul" onclick="mobilMenuKapat()">Bir Çiçek Koleji</a>
@@ -531,22 +535,59 @@ footer{background:#15152A;color:#fff;padding:52px 0 26px}
   </div>
 </section>
 
+<!-- ═══ PODCAST (podcast_uret.py üretir) ═══ -->
+<!--PODCAST-BASLA-->
+<section class="bolum podcast-modul" id="podcast">
+  <div class="icerik pm-izgara">
+    <div class="pm-sol">
+      <div class="etiket"><span class="karo karo-g">P</span> Podcast</div>
+      <div class="pm-baslik"><svg class="mi pm-can" aria-hidden="true" viewBox="0 0 64 64"><use href="materyal-ikonlar.svg#m-can"/></svg><h2 class="baslik-2">Yolda, mutfakta, uyumadan önce dinle.</h2></div>
+      <p class="govde">Çocuğu İzle Podcast: 5, 10 ve 15 dakikalık Montessori sohbetleri.</p>
+      <div class="pc-kart" data-pc-kart data-kod="ci-001">
+  <div class="pc-ust">
+    <span class="pc-ikon" data-pc-ikon aria-hidden="true" style="background:#FBDAD5"><svg class="" aria-hidden="true" viewBox="0 0 64 64"><use href="materyal-ikonlar.svg#m-pembe-kule"/></svg></span>
+    <div class="pc-bilgi">
+      <div class="pc-etiket" data-pc-etiket>SON BÖLÜM</div>
+      <div class="pc-baslik" data-pc-baslik>Kelime Sayısı Değil, Karşılıklı Konuşma</div>
+      <div class="pc-kim" data-pc-kim>Emrah Bay</div>
+    </div>
+    <button type="button" class="pc-oynat" data-pc-oynat aria-label="Oynat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.5v13l10.5-6.5z" fill="currentColor"/></svg></button>
+  </div>
+  <input class="pc-ilerleme" type="range" min="0" max="265" value="0" step="1" data-pc-ilerleme aria-label="Bölümde ilerle">
+  <div class="pc-zaman"><span data-pc-konum>0:00</span><span style="display:flex;gap:12px;align-items:center"><a class="pc-yazi-bag" data-pc-yazi href="podcast/kelime-sayisi-degil-karsilikli-konusma.html">Yazıyı oku →</a><button type="button" class="pc-hiz" data-pc-hiz aria-label="Dinleme hızı">1x</button></span><span data-pc-sure>4:25</span></div>
+  <div class="pc-takip">
+    <div class="pc-takip-baslik">Takip et, yeni bölümü kaçırma</div>
+    <div class="pc-platformlar"><span class="pc-platform" aria-disabled="true" title="Yakında"><span class="arti" aria-hidden="true">+</span><span class="logo" aria-hidden="true"></span><span>Spotify</span></span><span class="pc-platform" aria-disabled="true" title="Yakında"><span class="arti" aria-hidden="true">+</span><span class="logo" aria-hidden="true"></span><span>Apple Podcasts</span></span><span class="pc-platform" aria-disabled="true" title="Yakında"><span class="arti" aria-hidden="true">+</span><span class="logo" aria-hidden="true"></span><span>YouTube Music</span></span><span class="pc-platform" aria-disabled="true" title="Yakında"><span class="arti" aria-hidden="true">+</span><span class="logo" aria-hidden="true"></span><span>Amazon Music</span></span></div>
+  </div>
+</div>
+    </div>
+    <div class="pm-sag">
+      <div class="pm-sag-bas"><h3>Bölümler</h3><a href="podcast.html">Tüm bölümler →</a></div>
+      <div class="pc-liste"><div class="pc-satir" data-pc-satir data-kat="Montessori"><button type="button" class="pc-satir-sec" data-pc-sec="ci-001" aria-label="Kelime Sayısı Değil, Karşılıklı Konuşma bölümünü oynat"><span class="pc-satir-ikon" aria-hidden="true" style="background:#FBDAD5"><svg class="" aria-hidden="true" viewBox="0 0 64 64"><use href="materyal-ikonlar.svg#m-pembe-kule"/></svg></span><span class="pc-satir-metin"><span class="pc-satir-kat">Montessori · 4 DK</span><span class="pc-satir-ad">Kelime Sayısı Değil, Karşılıklı Konuşma</span></span></button><a class="pc-satir-yazi" href="podcast/kelime-sayisi-degil-karsilikli-konusma.html">Yazıyı oku</a></div><p class="pc-bos">Yeni bölümler her hafta geliyor.</p></div>
+    </div>
+  </div>
+</section>
+<!--PODCAST-BITIR-->
+
 <!-- ═══ KİTAPLIK ═══ -->
 <section class="bolum kitaplik" id="kitaplik">
   <div class="icerik">
     <div class="bolum-bas">
       <div class="etiket"><span class="karo karo-g">K</span>İçerik Kitaplığı</div>
       <h2 class="baslik-2">Raflar diziliyor, hepsi Türkçe.</h2>
-      <p class="govde">Yazılar, podcast bölümleri ve videolar tek kitaplıkta toplanıyor. Her biri kendi sayfasında, herkese açık olarak yayına alınıyor.</p>
+      <p class="govde">Yazılar ve videolar tek kitaplıkta toplanıyor; podcast bölümleri yukarıda. Her biri kendi sayfasında, herkese açık olarak yayına alınıyor.</p>
     </div>
 
     <div class="kitaplik-sekmeler" role="tablist" aria-label="İçerik türü">
       <button class="sekme aktif" role="tab" aria-selected="true" onclick="sekmeSec(this,'blog')"><svg class="mi mi-sekme" aria-hidden="true"><use href="materyal-ikonlar.svg#m-zimpara-harf"/></svg>Blog</button>
-      <button class="sekme" role="tab" aria-selected="false" onclick="sekmeSec(this,'podcast')"><svg class="mi mi-sekme" aria-hidden="true"><use href="materyal-ikonlar.svg#m-ses-kutusu"/></svg>Podcast</button>
       <button class="sekme" role="tab" aria-selected="false" onclick="sekmeSec(this,'video')"><svg class="mi mi-sekme" aria-hidden="true"><use href="materyal-ikonlar.svg#m-renk-tableti"/></svg>Video</button>
     </div>
 
-    <div class="kitap-izgara" id="panel-blog" role="tabpanel">
+    <div class="kitap-izgara" id="panel-blog" role="tabpanel"><!--BLOG-PODCAST-BASLA-->
+      <a class="kitap kitap-bag" href="podcast/kelime-sayisi-degil-karsilikli-konusma.html"><div class="kitap-gorsel kg-1"><span class="kg-ikon"><svg class="mi" aria-hidden="true" viewBox="0 0 64 64"><use href="materyal-ikonlar.svg#m-pembe-kule"/></svg></span><span class="kitap-tur">Blog · Podcast</span></div>
+        <div class="kitap-ic"><div class="kitap-kat">Montessori</div><div class="kitap-ad">Kelime Sayısı Değil, Karşılıklı Konuşma</div>
+        <div class="kitap-meta"><span>4 dk okuma · 4:25 dinleme</span><b class="yeni">Yeni</b></div></div></a>
+      <!--BLOG-PODCAST-BITIR-->
       <article class="kitap"><div class="kitap-gorsel kg-3"><span class="kg-ikon"><svg class="mi" aria-hidden="true"><use href="materyal-ikonlar.svg#m-yaprak"/></svg></span><span class="kitap-tur">Blog</span></div>
         <div class="kitap-ic"><div class="kitap-kat">Orman Okulu</div><div class="kitap-ad">Orman Okulu Nedir? Doğanın İçinde Büyümek</div>
         <div class="kitap-meta"><span>6 dk okuma</span><b class="yakinda">Yakında</b></div></div></article>
@@ -561,20 +602,6 @@ footer{background:#15152A;color:#fff;padding:52px 0 26px}
         <div class="kitap-meta"><span>8 dk okuma</span><b class="yakinda">Yakında</b></div></div></article>
     </div>
 
-    <div class="kitap-izgara" id="panel-podcast" role="tabpanel" style="display:none">
-      <article class="kitap"><div class="kitap-gorsel kg-4"><span class="kg-ikon"><svg class="mi" aria-hidden="true"><use href="materyal-ikonlar.svg#m-sayi-cubugu"/></svg></span><span class="kitap-tur">Bölüm 4</span></div>
-        <div class="kitap-ic"><div class="kitap-kat">Pedagoji</div><div class="kitap-ad">Motivasyonun Kaynağı: İçsel mi, Dışsal mı?</div>
-        <div class="kitap-meta"><span>20 dk</span><b class="yakinda">Yakında</b></div></div></article>
-      <article class="kitap"><div class="kitap-gorsel kg-2"><span class="kg-ikon"><svg class="mi" aria-hidden="true"><use href="materyal-ikonlar.svg#m-merdiven"/></svg></span><span class="kitap-tur">Bölüm 3</span></div>
-        <div class="kitap-ic"><div class="kitap-kat">Gelişim</div><div class="kitap-ad">Hassas Dönemler: Pencereleri Yakalamak</div>
-        <div class="kitap-meta"><span>25 dk</span><b class="yakinda">Yakında</b></div></div></article>
-      <article class="kitap"><div class="kitap-gorsel kg-1"><span class="kg-ikon"><svg class="mi" aria-hidden="true"><use href="materyal-ikonlar.svg#m-geometrik"/></svg></span><span class="kitap-tur">Bölüm 2</span></div>
-        <div class="kitap-ic"><div class="kitap-kat">Gelişim</div><div class="kitap-ad">Hazırlanmış Ortam: Beyin ve Mekân Arasındaki Bağ</div>
-        <div class="kitap-meta"><span>22 dk</span><b class="yakinda">Yakında</b></div></div></article>
-      <article class="kitap"><div class="kitap-gorsel kg-3"><span class="kg-ikon"><svg class="mi" aria-hidden="true"><use href="materyal-ikonlar.svg#m-alfabe"/></svg></span><span class="kitap-tur">Bölüm 1</span></div>
-        <div class="kitap-ic"><div class="kitap-kat">Giriş</div><div class="kitap-ad">Montessori Hakkında En Sık Sorulan 10 Soru</div>
-        <div class="kitap-meta"><span>18 dk</span><b class="yakinda">Yakında</b></div></div></article>
-    </div>
 
     <div class="kitap-izgara" id="panel-video" role="tabpanel" style="display:none">
       <article class="kitap"><div class="kitap-gorsel kg-1"><span class="kg-ikon"><svg class="mi" aria-hidden="true"><use href="materyal-ikonlar.svg#m-pembe-kule"/></svg></span><span class="kitap-tur">Video</span></div>
@@ -737,7 +764,7 @@ function mobilMenuKapat(){document.getElementById('mobilMenu').classList.remove(
 function sekmeSec(dugme, id){
   document.querySelectorAll('.sekme').forEach(s=>{s.classList.remove('aktif');s.setAttribute('aria-selected','false')});
   dugme.classList.add('aktif');dugme.setAttribute('aria-selected','true');
-  ['blog','podcast','video'].forEach(p=>{
+  ['blog','video'].forEach(p=>{
     document.getElementById('panel-'+p).style.display = p===id ? 'grid' : 'none';
   });
 }
@@ -755,5 +782,9 @@ try{
   });
 }catch(e){ console.warn('Oturum kontrolü atlandı:', e); }
 </script>
+<!--PODCAST-VERI-BASLA-->
+<script type="application/json" id="podcast-veri">{"site": "cocugu-izle", "ad": "Çocuğu İzle Podcast", "liste_url": "podcast.html", "kapak": "", "bolumler": [{"kod": "ci-001", "baslik": "Kelime Sayısı Değil, Karşılıklı Konuşma", "kim": "Emrah Bay", "kategori": "Montessori", "uzunluk": "4 DK", "sure_sn": 265, "ses_url": "podcast/ses/cocugu-izle-001-kelime-sayisi-degil-karsilikli-konusma.mp3", "sayfa": "podcast/kelime-sayisi-degil-karsilikli-konusma.html", "ikon": "<svg class=\"\" aria-hidden=\"true\" viewBox=\"0 0 64 64\"><use href=\"materyal-ikonlar.svg#m-pembe-kule\"/><\/svg>", "zemin": "#FBDAD5"}]}</script>
+<script src="podcast/oynatici.js" defer></script>
+<!--PODCAST-VERI-BITIR-->
 </body>
 </html>
