@@ -92,7 +92,11 @@
     var etiket = hepsi('[data-pc-etiket]');
     etiket.forEach(function (d) {
       var ilk = BOLUMLER[0] && BOLUMLER[0].kod === b.kod;
-      d.textContent = caliyor ? 'ŞİMDİ ÇALIYOR' : (ilk ? 'SON BÖLÜM' : 'SEÇİLEN BÖLÜM');
+      if (!d.hasAttribute('data-ilk')) d.setAttribute('data-ilk', d.textContent);
+      var sabit = d.getAttribute('data-ilk');
+      var kart = d.closest('[data-pc-kart]');
+      var kendi = kart && kart.getAttribute('data-kod') === b.kod;
+      d.textContent = caliyor ? 'ŞİMDİ ÇALIYOR' : (kendi && sabit !== 'SON BÖLÜM' ? sabit : (ilk ? 'SON BÖLÜM' : 'SEÇİLEN BÖLÜM'));
     });
     miniGuncelle();
   }
