@@ -9,9 +9,11 @@ Gerekli : pip install markdown pyyaml
 """
 import html
 import json
+import os
 import pathlib
 import re
-from datetime import date
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
 
 import markdown
 import yaml
@@ -40,6 +42,9 @@ IKON = {
     "uc-asamali-ders": "renk-tableti", "gozlem-kaydi-tutmak": "sayi-cubugu",
     "normallesme-ve-calisma-dongusu": "altin-boncuk", "karma-yas-grubu": "pembe-kule",
     "nezaket-ve-incelik-dersleri": "giyinme",
+    "sessizlik-oyunu": "silindir-blok", "aile-bulusmalarinda-nezaket": "giyinme",
+    "yatak-odasi-hazirlanmis-ortam": "geometrik", "sinirlar-icinde-ozgurluk": "merdiven",
+    "evde-yogunlasma": "altin-boncuk", "ders-sunumu-ilkeleri": "renk-tableti", "tatil-donusu-ilk-hafta": "sayi-cubugu",
 }
 SIRA = {
     "anne": ["emici-zihin", "evde-gozlem", "odul-yerine-icsel-motivasyon", "hatadan-ogrenmek",
@@ -52,6 +57,20 @@ e = lambda s: html.escape(str(s or ""), quote=True)
 mi = lambda ad, sinif="mi": f'<svg class="{sinif}" aria-hidden="true"><use href="{{kok}}materyal-ikonlar.svg#m-{ad}"/></svg>'
 
 
+def yayinda(d, simdi=None):
+    """Yayın takvimi: onay: false olan yazı yayınlanmaz; onaylı yazı tarih (YYYY-AA-GG) ve saat (varsayılan 10:00,
+    İstanbul saati) gelince yayına girer. Tarihi olmayan eski yazılar yayındadır. ONIZLEME=1 her şeyi gösterir.
+    Site her sabah .github/workflows/gunluk-yazi.yml ile yeniden üretilir."""
+    if os.environ.get("ONIZLEME") == "1":
+        return True
+    if d.get("onay") is False:
+        return False
+    if not d.get("tarih"):
+        return True
+    zaman = datetime.fromisoformat(f'{d["tarih"]}T{d.get("saat", "10:00")}')
+    return zaman <= (simdi or datetime.now(ZoneInfo("Europe/Istanbul")).replace(tzinfo=None))
+
+
 def yazilari_oku():
     yazilar = {}
     for rehber in REHBERLER:
@@ -60,10 +79,15 @@ def yazilari_oku():
             metin = yol.read_text(encoding="utf-8")
             _, bilgi, govde = metin.split("---", 2)
             d = yaml.safe_load(bilgi)
+            if d.get("tarih"):
+                d["tarih"] = str(d["tarih"])
+            if not yayinda(d):
+                continue
             d["kisa_ad"] = yol.stem
             d["govde_html"] = markdown.markdown(govde, extensions=["md_in_html", "sane_lists"])
             liste.append(d)
         sira = SIRA[rehber]
+        liste.sort(key=lambda d: d.get("tarih", ""), reverse=True)
         liste.sort(key=lambda d: sira.index(d["kisa_ad"]) if d["kisa_ad"] in sira else 99)
         yazilar[rehber] = liste
     return yazilar
