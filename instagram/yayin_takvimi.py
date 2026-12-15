@@ -32,7 +32,20 @@ import urllib.request
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TAKVIM = os.path.join(KOK, "instagram", "takvim.json")
-API = "https://graph.instagram.com/v21.0"
+API_ADRESLERI = {
+    # Instagram ile giriş anahtarı
+    "instagram": "https://graph.instagram.com/v21.0",
+    # Facebook / birleşik giriş (sistem kullanıcısı) anahtarı
+    "facebook": "https://graph.facebook.com/v21.0",
+}
+
+
+def ayar():
+    return takvim_oku()["ayar"]
+
+
+def api():
+    return API_ADRESLERI[ayar().get("api", "instagram")]
 TR = dt.timezone(dt.timedelta(hours=3))
 
 
@@ -96,9 +109,9 @@ def istek(yol, veri=None, yontem="GET"):
     veri = dict(veri or {}, access_token=anahtar)
     kod = urllib.parse.urlencode(veri)
     if yontem == "GET":
-        req = urllib.request.Request(f"{API}/{yol}?{kod}")
+        req = urllib.request.Request(f"{api()}/{yol}?{kod}")
     else:
-        req = urllib.request.Request(f"{API}/{yol}", data=kod.encode(), method="POST")
+        req = urllib.request.Request(f"{api()}/{yol}", data=kod.encode(), method="POST")
     try:
         with urllib.request.urlopen(req, timeout=60) as r:
             return json.load(r)
@@ -109,10 +122,16 @@ def istek(yol, veri=None, yontem="GET"):
 
 
 def hesap_dogrula(beklenen):
-    ben = istek("me", {"fields": "user_id,username"})
+    a = ayar()
+    if a.get("api") == "facebook":
+        ig_id = a["ig_kullanici_id"]
+        ben = istek(ig_id, {"fields": "username"})
+    else:
+        ben = istek("me", {"fields": "user_id,username"})
+        ig_id = ben.get("user_id")
     if ben.get("username", "").lower() != beklenen.lower():
         sys.exit(f"Anahtar @{ben.get('username')} hesabına ait; takvimdeki hesap @{beklenen}. Paylaşım durduruldu.")
-    return ben["user_id"]
+    return ig_id
 
 
 def instagram(deneme=False):
@@ -164,6 +183,19 @@ def kontrol():
     hesap_dogrula(t["ayar"]["hesap"])
     print(f"Anahtar @{t['ayar']['hesap']} hesabına ait.")
     anahtar = os.environ["IG_ERISIM_ANAHTARI"]
+    if t["ayar"].get("api") == "facebook":
+        # Sistem kullanıcısı anahtarı uzatılamaz; süresi bitmeden Meta'da yenisi alınıp secret güncellenir.
+        bilgi = istek("debug_token", {"input_token": anahtar}).get("data", {})
+        bitis = int(bilgi.get("expires_at") or 0)
+        if not bitis:
+            print("Anahtarın bitiş tarihi yok (süresiz).")
+            return
+        kalan = (dt.datetime.fromtimestamp(bitis, dt.timezone.utc) - simdi()).days
+        tarih = dt.datetime.fromtimestamp(bitis, TR).strftime("%d.%m.%Y")
+        if kalan < 14:
+            sys.exit(f"Instagram anahtarının süresi {tarih} tarihinde bitiyor ({kalan} gün). Meta'da yeni anahtar alıp IG_ERISIM_ANAHTARI güncellenmeli.")
+        print(f"Anahtar {tarih} tarihine kadar geçerli ({kalan} gün).")
+        return
     try:
         r = urllib.request.urlopen("https://graph.instagram.com/refresh_access_token?" + urllib.parse.urlencode(
             {"grant_type": "ig_refresh_token", "access_token": anahtar}), timeout=60)

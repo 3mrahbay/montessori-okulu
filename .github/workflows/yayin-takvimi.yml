@@ -8,6 +8,12 @@ on:
     - cron: "*/15 * * * *"   # 15 dakikada bir (GitHub birkaç dakika gecikebilir)
     - cron: "0 6 * * 1"      # pazartesi 09:00 TSİ: Instagram anahtarı kontrolü
   workflow_dispatch:
+    inputs:
+      is:
+        description: "yayin: takvimi çalıştır, kontrol: yalnızca anahtarı kontrol et (paylaşım yok)"
+        type: choice
+        options: [yayin, kontrol]
+        default: yayin
 
 concurrency:
   group: yayin-takvimi
@@ -18,7 +24,7 @@ permissions:
 
 jobs:
   yayin:
-    if: github.event.schedule != '0 6 * * 1'
+    if: (github.event_name == 'schedule' && github.event.schedule != '0 6 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.is == 'yayin')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -49,11 +55,14 @@ jobs:
           fi
 
   anahtar-kontrol:
-    if: github.event.schedule == '0 6 * * 1'
+    if: (github.event_name == 'schedule' && github.event.schedule == '0 6 * * 1') || (github.event_name == 'workflow_dispatch' && inputs.is == 'kontrol')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Anahtar doğru hesaba mı ait, süresini uzat
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Anahtar doğru hesaba mı ait, süresi ne zaman bitiyor
         env:
           IG_ERISIM_ANAHTARI: ${{ secrets.IG_ERISIM_ANAHTARI }}
         run: |
