@@ -3,7 +3,7 @@
  "kaynak": "cocugu-izle",
  "podcast": "Çocuğu İzle Podcast",
  "site": "https://montessoriokulu.com",
- "guncelleme": "2026-12-15T00:15:44+00:00",
+ "guncelleme": "2026-12-15T06:41:36+00:00",
  "icerikler": [
   {
    "kod": "ci-001",
@@ -14,7 +14,7 @@
    "yazar": "Emrah Bay",
    "yayin": "2026-12-15T20:30:00+03:00",
    "sayfa_url": "https://montessoriokulu.com/podcast/kelime-sayisi-degil-karsilikli-konusma",
-   "ses_url": null,
+   "ses_url": "https://montessoriokulu.com/podcast/ses/cocugu-izle-001-kelime-sayisi-degil-karsilikli-konusma.mp3",
    "sure_sn": 265,
    "kapak_url": "https://montessoriokulu.com/podcast/kapak/cocugu-izle-001-kapak.png"
   }
