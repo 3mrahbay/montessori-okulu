@@ -1,0 +1,40 @@
+# Rehber yazılarını takvimine göre yayına alır: her sabah 10:03'te (TSİ) rehber_uret.py çalışır.
+# Yalnızca onay: true olan ve tarihi/saati gelmiş yazılar sitede görünür (bkz. rehber_uret.py: yayinda).
+# Yeni bir yazı yayına girdiyse (rehber.html değiştiyse) üretilen sayfalar main'e kaydedilir ve Cloudflare Pages yayınlar.
+name: Günlük yazı
+
+on:
+  schedule:
+    - cron: "3 7 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: gunluk-yazi
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "markdown>=3.5" "pyyaml>=6"
+      - name: Rehberi üret
+        run: python3 rehber_uret.py
+      - name: Yeni yazı yayına girdiyse kaydet
+        run: |
+          if [ -z "$(git status --porcelain rehber.html)" ]; then
+            echo "Bugün yayına giren yazı yok."; git checkout -- .; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add rehber rehber.html sitemap.xml
+          git commit -m "Günlük yazı: rehbere yeni yazı eklendi"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 10; done
+          exit 1
