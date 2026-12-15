@@ -31,7 +31,7 @@ CFG = {
     "yazar": "Emrah Bay · montessoriokulu.com",
     "sunucu": "Emrah Bay",
     "telif": "montessoriokulu.com",
-    "eposta": "",                       # Apple Podcasts için gerekli; Emrah Bay'ın onayıyla yazılacak
+    "eposta": "emrahby@gmail.com",      # Apple Podcasts iletişim adresi (Emrah Bay, 15 Ara)
     "site": SITE,
     "liste_yol": "/podcast",
     "kapak_3000": "", "kapak_1400": "", "kapak_600": "",

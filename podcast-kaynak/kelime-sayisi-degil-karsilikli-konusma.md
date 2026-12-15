@@ -6,7 +6,7 @@ kisa_cevap: "2018'de 36 çocukla yapılan bir araştırmada, çocuğun duyduğu 
 kategori: Montessori
 bolum_no: 1
 sezon: 1
-yayin: "2026-12-15T20:30:00+03:00"
+yayin: "2026-12-15T12:00:00+03:00"
 ses: /podcast/ses/cocugu-izle-001-kelime-sayisi-degil-karsilikli-konusma.mp3
 sure_sn: 265
 bayt: 6355436
