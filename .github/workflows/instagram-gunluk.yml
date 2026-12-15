@@ -1,0 +1,52 @@
+# Günlük karusel ve Reels paylaşımlarını zamanında gönderir (instagram/gunluk-takvim.json).
+# Podcast Reels'leri ayrı akışta (yayin-takvimi.yml, instagram/takvim.json).
+# Motor: instagram/yayinla.py (beş sitede aynı dosya). Onaysız hiçbir kayıt gönderilmez.
+name: Instagram günlük paylaşımlar
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # 15 dakikada bir (GitHub birkaç dakika gecikebilir)
+  workflow_dispatch:
+    inputs:
+      is:
+        description: "instagram: zamanı gelenleri gönder · kontrol: yalnızca anahtarı kontrol et (paylaşım yok) · deneme: ne yapılacağını yaz"
+        type: choice
+        options: [deneme, kontrol, instagram]
+        default: deneme
+
+concurrency:
+  group: instagram-gunluk
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  calis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      IG_TAKVIM: instagram/gunluk-takvim.json
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ne yapılacak
+        id: is
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then echo "is=${{ inputs.is }}" >> "$GITHUB_OUTPUT";
+          else echo "is=instagram" >> "$GITHUB_OUTPUT"; fi
+      - name: Çalıştır
+        env:
+          IG_ERISIM_ANAHTARI: ${{ secrets.IG_ERISIM_ANAHTARI }}
+        run: python3 instagram/yayinla.py ${{ steps.is.outputs.is }}
+      - name: Takvimdeki durumu kaydet
+        if: always() && steps.is.outputs.is == 'instagram'
+        run: |
+          if [ -n "$(git status --porcelain instagram/gunluk-takvim.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add instagram/gunluk-takvim.json && git commit -m "Instagram: günlük paylaşım durumu [skip ci]"
+            for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          fi

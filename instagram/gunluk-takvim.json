@@ -1,0 +1,91 @@
+{
+  "not": "Günlük karusel ve Reels paylaşımları (instagram/yayinla.py, iş akışı instagram-gunluk.yml). Podcast Reels'leri ayrıca instagram/takvim.json'da. Bir paylaşım yalnızca onay true, durum bekliyor ve zamanı geçmişse gönderilir. onay değerini yalnızca Emrah'ın açık onayıyla true yapın. Dosyalar instagram/medya/ altında durur.",
+  "yerel": {
+    "/instagram/medya/": "instagram/medya/"
+  },
+  "hesaplar": {
+    "montessori": {
+      "kullanici": "montessoriokulucom",
+      "ig_kullanici_id": "17841469391958037",
+      "anahtar_ortam": "IG_ERISIM_ANAHTARI",
+      "site": "https://montessoriokulu.com",
+      "site_klasoru": "",
+      "anahtar_bitis": "2027-02-13"
+    }
+  },
+  "paylasimlar": [
+    {
+      "kod": "montessori-2026-12-22-karusel",
+      "hesap": "montessori",
+      "tur": "karusel",
+      "gorseller": [
+        "/instagram/medya/montessori-2026-12-22-karusel/01.jpg",
+        "/instagram/medya/montessori-2026-12-22-karusel/02.jpg",
+        "/instagram/medya/montessori-2026-12-22-karusel/03.jpg",
+        "/instagram/medya/montessori-2026-12-22-karusel/04.jpg",
+        "/instagram/medya/montessori-2026-12-22-karusel/05.jpg",
+        "/instagram/medya/montessori-2026-12-22-karusel/06.jpg",
+        "/instagram/medya/montessori-2026-12-22-karusel/07.jpg"
+      ],
+      "aciklama": "Öğretmen arkadaşlar, bu hafta size bir sorumuz var: Son verdiğiniz derste kaç sözcük kullandınız?\n\nMaria Montessori, \"The Montessori Method\" kitabında bireysel dersin üç özelliğini sayar: kısalık, sadelik ve nesnellik. Öğretmenin kişiliği geri planda kalır; çocuğun aklında kalması gereken materyal ve onunla yapılacak harekettir.\n\nLillard ve arkadaşlarının 2017 tarihli çalışması da Montessori sınıflarını tanımlarken çocukların kendilerine öğretilmiş etkinlikler arasından seçim yapmakta özgür olduğunu vurgular. Yani sunum, çocuğun özgür seçiminin kapısıdır.\n\nYazıda dersten önceki hazırlığı, davetin zamanlamasını, ders sırasında el ve sözün dengesini, dersten sonraki gözlemi ve bir meslektaşla yapabileceğiniz \"sözcük sayımı\" alıştırmasını bulabilirsiniz.\n\nYazının tamamı profildeki bağlantıda.\n\n#montessori #montessoriöğretmeni #dersunumu #okulöncesiöğretmeni #erkençocukluk",
+      "zaman": "2026-12-22T20:00:00+03:00",
+      "onay": true,
+      "durum": "bekliyor"
+    },
+    {
+      "kod": "montessori-2026-12-23-karusel",
+      "hesap": "montessori",
+      "tur": "karusel",
+      "gorseller": [
+        "/instagram/medya/montessori-2026-12-23-karusel/01.jpg",
+        "/instagram/medya/montessori-2026-12-23-karusel/02.jpg",
+        "/instagram/medya/montessori-2026-12-23-karusel/03.jpg",
+        "/instagram/medya/montessori-2026-12-23-karusel/04.jpg",
+        "/instagram/medya/montessori-2026-12-23-karusel/05.jpg",
+        "/instagram/medya/montessori-2026-12-23-karusel/06.jpg",
+        "/instagram/medya/montessori-2026-12-23-karusel/07.jpg"
+      ],
+      "aciklama": "Kış ayları aile buluşmalarıyla dolu. Çocuklar için hem heyecanlı hem yorucu günler.\n\nMontessori eğitiminde \"nezaket ve incelik\" (grace and courtesy) adıyla bilinen bir ders alanı var. Uluslararası Montessori Derneği (AMI) bu dersleri, saygıyı ve uyumlu ilişkileri destekleyen sosyal davranışların bilinçli olarak öğretilmesi diye tanımlıyor. Dersler canlandırma ve yetişkinin örnekliğiyle veriliyor.\n\nEvdeki karşılığı basit: Misafirliğe gitmeden önce sakin bir anda, oyun gibi küçük provalar. Böylece çocuk, kalabalığın ortasında yeni bir şey öğrenmek zorunda kalmıyor.\n\nYazıda prova edilebilecek durumları, kuzenler arasında sıra beklemeyi, ziyaret günü hatırlatmaların nasıl yapılacağını ve yorulan çocuk için önerileri bulabilirsiniz.\n\nYazının tamamı profildeki bağlantıda.\n\n#montessori #nezaketveincelik #değerlereğitimi #ebeveynlik #çocukgelişimi",
+      "zaman": "2026-12-23T20:00:00+03:00",
+      "onay": true,
+      "durum": "bekliyor"
+    },
+    {
+      "kod": "montessori-2026-12-24-karusel",
+      "hesap": "montessori",
+      "tur": "karusel",
+      "gorseller": [
+        "/instagram/medya/montessori-2026-12-24-karusel/01.jpg",
+        "/instagram/medya/montessori-2026-12-24-karusel/02.jpg",
+        "/instagram/medya/montessori-2026-12-24-karusel/03.jpg",
+        "/instagram/medya/montessori-2026-12-24-karusel/04.jpg",
+        "/instagram/medya/montessori-2026-12-24-karusel/05.jpg",
+        "/instagram/medya/montessori-2026-12-24-karusel/06.jpg",
+        "/instagram/medya/montessori-2026-12-24-karusel/07.jpg",
+        "/instagram/medya/montessori-2026-12-24-karusel/08.jpg"
+      ],
+      "aciklama": "Çocuğun gününün önemli bir kısmını geçirdiği yatak odası, çoğu evde yetişkinin gözüyle döşenir.\n\nUluslararası Montessori Derneği (AMI) hazırlanmış ortamı düzen, gerçeklik, güzellik ve sadelikle tanımlıyor; her şey çocuğun boyuna göre. Bu yazıda bu fikri 1–3 yaş arası bir çocuğun yatak odasına taşıdık.\n\nÖnce güvenlik geliyor. Amerikan Pediatri Akademisi 1 yaşına kadar sert ve düz bir uyku yüzeyi öneriyor; yatakta yastık, battaniye ve peluş olmamalı. ABD Tüketici Ürünleri Güvenliği Komisyonu da mobilyaların duvara sabitlenmesini hatırlatıyor, çünkü çocuklar tırmanmayı sever.\n\nYazıda güvenlik listesini, alçak raf ve dolap önerilerini, yaşa göre uyku sürelerini ve \"çocuğun boyundan bakmak\" alıştırmasını bulabilirsiniz.\n\nYazının tamamı profildeki bağlantıda.\n\n#montessori #hazırlanmışortam #çocukodası #güvenliuyku #ebeveynlik",
+      "zaman": "2026-12-24T20:00:00+03:00",
+      "onay": true,
+      "durum": "bekliyor"
+    },
+    {
+      "kod": "montessori-2026-12-26-karusel",
+      "hesap": "montessori",
+      "tur": "karusel",
+      "gorseller": [
+        "/instagram/medya/montessori-2026-12-26-karusel/01.jpg",
+        "/instagram/medya/montessori-2026-12-26-karusel/02.jpg",
+        "/instagram/medya/montessori-2026-12-26-karusel/03.jpg",
+        "/instagram/medya/montessori-2026-12-26-karusel/04.jpg",
+        "/instagram/medya/montessori-2026-12-26-karusel/05.jpg",
+        "/instagram/medya/montessori-2026-12-26-karusel/06.jpg",
+        "/instagram/medya/montessori-2026-12-26-karusel/07.jpg"
+      ],
+      "aciklama": "\"Montessori'de çocuğa karışılmaz\" diye bir yanlış anlama var. Oysa Montessori'nin özgürlük anlayışı her zaman bir çerçevenin içinde durur.\n\nMaria Montessori, \"The Montessori Method\" kitabında çocuğun özgürlüğünün sınırını topluluğun ortak yararı olarak koyar. Uluslararası Montessori Derneği de 0–3 yaşı \"sınırlar içinde özgürlük\", 3–6 yaşı \"özgürlük ve öz disiplin\" diye anlatır.\n\nABD Hastalık Kontrol ve Önleme Merkezleri'nin (CDC) ebeveyn rehberi de aynı yöne işaret ediyor: Küçük çocuklar bir seferde iki üç kuralı hatırlayabilir, kurallar tutarlılıkla işler ve çocukla ilgilenen bütün yetişkinler aynı kuralları uygulamalıdır.\n\nYazıda ortamla konan sınırları, olumlu cümle örneklerini, sınırı söylemenin biçimini ve evin üç kuralını yazma alıştırmasını bulabilirsiniz.\n\nYazının tamamı profildeki bağlantıda.\n\n#montessori #sınırlariçindeözgürlük #ebeveynlik #pozitifdisiplin #çocukgelişimi",
+      "zaman": "2026-12-26T11:00:00+03:00",
+      "onay": true,
+      "durum": "bekliyor"
+    }
+  ]
+}
