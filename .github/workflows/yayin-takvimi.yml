@@ -1,0 +1,61 @@
+# Saatli yayın: podcast bölümlerini zamanında sitede açar,
+# Emrah'ın onayladığı Reels'leri zamanında Instagram'a gönderir.
+# Ayrıntı: instagram/BENIOKU.md
+name: Yayın takvimi
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # 15 dakikada bir (GitHub birkaç dakika gecikebilir)
+    - cron: "0 6 * * 1"      # pazartesi 09:00 TSİ: Instagram anahtarı kontrolü
+  workflow_dispatch:
+
+concurrency:
+  group: yayin-takvimi
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  yayin:
+    if: github.event.schedule != '0 6 * * 1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "markdown>=3.5" "pyyaml>=6"
+      - run: git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Saati gelen bölümü sitede aç
+        run: |
+          python3 instagram/yayin_takvimi.py site
+          if [ -n "$(git status --porcelain)" ]; then
+            git add -A && git commit -m "Yayın takvimi: bölüm yayına alındı" && git push
+          fi
+
+      - name: Onaylı Reels'i Instagram'a gönder
+        env:
+          IG_ERISIM_ANAHTARI: ${{ secrets.IG_ERISIM_ANAHTARI }}
+        run: python3 instagram/yayin_takvimi.py instagram
+
+      - name: Takvimdeki durumu kaydet
+        if: always()
+        run: |
+          if [ -n "$(git status --porcelain instagram/takvim.json)" ]; then
+            git add instagram/takvim.json && git commit -m "Yayın takvimi: Instagram durumu" && git push
+          fi
+
+  anahtar-kontrol:
+    if: github.event.schedule == '0 6 * * 1'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Anahtar doğru hesaba mı ait, süresini uzat
+        env:
+          IG_ERISIM_ANAHTARI: ${{ secrets.IG_ERISIM_ANAHTARI }}
+        run: |
+          if [ -z "$IG_ERISIM_ANAHTARI" ]; then echo "Anahtar henüz eklenmedi."; exit 0; fi
+          python3 instagram/yayin_takvimi.py kontrol

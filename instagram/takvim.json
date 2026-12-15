@@ -1,0 +1,21 @@
+{
+  "ayar": {
+    "site": "https://montessoriokulu.com",
+    "hesap": "montessoriokulucom",
+    "site_ureticileri": [
+      "podcast_uret.py"
+    ],
+    "not": "Bir Reels yalnızca onay true, durum bekliyor ve zaman geçmişse paylaşılır. onay değerini yalnızca Emrah'ın açık onayıyla true yapın."
+  },
+  "reels": [
+    {
+      "kod": "ci-001",
+      "video": "/podcast/reels/cocugu-izle-001-reels.mp4",
+      "kapak": "/podcast/reels/cocugu-izle-001-reels-kapak.jpg",
+      "aciklama": "Yıllardır ebeveynlere hep aynı sayı söylendi: 30 milyon kelime. Peki asıl fark kelime sayısında değilse?\n\nMIT ve Harvard'ın 2018 araştırması, beynin dil bölgesindeki etkinliğin duyulan kelime sayısından çok karşılıklı konuşmayla ilişkili olduğunu buldu.\n\nÇocuğu İzle Podcast'in ilk bölümünün tamamı ve kaynakları montessoriokulu.com/podcast sayfasında.\n\n#montessori #çocukgelişimi #erkençocukluk #dilgelişimi #ebeveynlik #podcast",
+      "zaman": null,
+      "onay": false,
+      "durum": "bekliyor"
+    }
+  ]
+}

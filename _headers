@@ -5,3 +5,8 @@
 
 /*.png
   Cache-Control: public, max-age=604800
+
+/instagram/*
+  X-Robots-Tag: noindex
+/podcast/reels/*
+  X-Robots-Tag: noindex
