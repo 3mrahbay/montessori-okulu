@@ -185,11 +185,12 @@ def kontrol():
     anahtar = os.environ["IG_ERISIM_ANAHTARI"]
     if t["ayar"].get("api") == "facebook":
         # Sistem kullanıcısı anahtarı uzatılamaz; süresi bitmeden Meta'da yenisi alınıp secret güncellenir.
-        bilgi = istek("debug_token", {"input_token": anahtar}).get("data", {})
-        bitis = int(bilgi.get("expires_at") or 0)
-        if not bitis:
-            print("Anahtarın bitiş tarihi yok (süresiz).")
+        # Meta bitiş tarihini bu anahtarla göstermiyor; anahtar alınırken not edilen tarih kullanılır.
+        yazili = t["ayar"].get("anahtar_bitis")
+        if not yazili:
+            print("Anahtarın bitiş tarihi takvimde yazılı değil.")
             return
+        bitis = int(dt.datetime.fromisoformat(yazili).replace(tzinfo=TR).timestamp())
         kalan = (dt.datetime.fromtimestamp(bitis, dt.timezone.utc) - simdi()).days
         tarih = dt.datetime.fromtimestamp(bitis, TR).strftime("%d.%m.%Y")
         if kalan < 14:
