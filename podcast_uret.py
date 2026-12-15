@@ -125,7 +125,7 @@ def bolum_sayfasi(b, bolumler):
         "author": {"@type": "Person", "name": "Emrah Bay", "jobTitle": "Çocuk Gelişimi ve Eğitimi Uzmanı"},
         "publisher": {"@type": "Organization", "@id": f"{SITE}/#org", "name": "Montessori Okulu", "url": SITE,
                       "logo": {"@type": "ImageObject", "url": f"{SITE}/logo-moc.png"}},
-        "image": f"{SITE}/og-image.png", "citation": [k["url"] for k in b.get("kaynaklar") or []],
+        "image": SITE + (b.get("paylasim") or "/og-image.png"), "citation": [k["url"] for k in b.get("kaynaklar") or []],
         "audio": {"@type": "AudioObject", "contentUrl": b["ses_url_tam"], "encodingFormat": "audio/mpeg",
                   "duration": f"PT{int(b['sure_sn']) // 60}M{int(b['sure_sn']) % 60}S"},
     }, {
@@ -143,6 +143,8 @@ def bolum_sayfasi(b, bolumler):
                  + "".join(pc.satir_html(CFG, d, ikon_fn(kok)) for d in digerleri)
                  + f'</div><p><a class="pd-tumu" href="{kok}podcast.html">Tüm bölümler →</a></p></div></section>')
     s = bas(f"{b['baslik']} · {CFG['ad']} — Montessori Okulu", b["ozet"], adres, kok, bas_ek(kok, ld))
+    if b.get("paylasim"):
+        s = s.replace(f'content="{SITE}/og-image.png"', f'content="{SITE}{b["paylasim"]}"')
     s += ust_bar(kok, "podcast")
     s += f'''
 <main>

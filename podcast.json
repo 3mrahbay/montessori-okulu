@@ -3,7 +3,7 @@
  "kaynak": "cocugu-izle",
  "podcast": "Çocuğu İzle Podcast",
  "site": "https://montessoriokulu.com",
- "guncelleme": "2026-12-14T11:14:18+00:00",
+ "guncelleme": "2026-12-15T00:15:44+00:00",
  "icerikler": [
   {
    "kod": "ci-001",
@@ -16,7 +16,7 @@
    "sayfa_url": "https://montessoriokulu.com/podcast/kelime-sayisi-degil-karsilikli-konusma",
    "ses_url": null,
    "sure_sn": 265,
-   "kapak_url": null
+   "kapak_url": "https://montessoriokulu.com/podcast/kapak/cocugu-izle-001-kapak.png"
   }
  ]
 }

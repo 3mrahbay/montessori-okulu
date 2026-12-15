@@ -11,6 +11,8 @@ ses: /podcast/ses/cocugu-izle-001-kelime-sayisi-degil-karsilikli-konusma.mp3
 sure_sn: 265
 bayt: 6355436
 okuma_dk: 4
+kapak: /podcast/kapak/cocugu-izle-001-kapak.png
+paylasim: /podcast/kapak/cocugu-izle-001-paylasim.png
 kisimlar:
   - {ad: "Açılış", sn: 0}
   - {ad: "Soru", sn: 45}

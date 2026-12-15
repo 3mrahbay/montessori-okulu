@@ -170,7 +170,8 @@ def rss(cfg, bolumler):
             f'<enclosure url="{xe(b["ses_url_tam"])}" length="{b.get("bayt", 0)}" type="audio/mpeg"/>'
             f'<itunes:duration>{int(b["sure_sn"])}</itunes:duration><itunes:episodeType>full</itunes:episodeType>'
             f'<itunes:episode>{b.get("bolum_no", 1)}</itunes:episode><itunes:season>{b.get("sezon", 1)}</itunes:season>'
-            f'<itunes:explicit>false</itunes:explicit></item>')
+            + (f'<itunes:image href="{S}{b["kapak"]}"/>' if b.get("kapak") else '')
+            + f'<itunes:explicit>false</itunes:explicit></item>')
     sahip = ""
     if cfg.get("eposta"):
         sahip = f'<itunes:owner><itunes:name>{xe(cfg["yazar"])}</itunes:name><itunes:email>{xe(cfg["eposta"])}</itunes:email></itunes:owner>'
