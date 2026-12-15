@@ -2,6 +2,9 @@
   "ayar": {
     "site": "https://montessoriokulu.com",
     "hesap": "montessoriokulucom",
+    "api": "facebook",
+    "ig_kullanici_id": "17841469391958037",
+    "anahtar_bitis": "2027-02-13",
     "site_ureticileri": [
       "podcast_uret.py"
     ],
