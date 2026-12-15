@@ -8,7 +8,7 @@ yas: "2–6 yaş"
 okuma_dk: 6
 tarih: '2026-12-27'
 saat: '10:00'
-onay: false
+onay: true
 kisa_cevap: "Montessori'ye göre çocuğun derin dikkati, ilgisine uygun bir işle ve bölünmeden geçen zamanla gelişir. Evde bunu desteklemek için çocuğun ulaşabileceği birkaç iş hazırlayın, günün belli bir saatini bölünmeyen çalışma zamanı olarak koruyun ve çocuk bir işe daldığında övmek, soru sormak ya da yardım etmek için araya girmeyin. Çocuk başını kaldırıp size döndüğünde konuşmanın sırası gelmiştir."
 anahtar: [montessori yoğunlaşma, çocukta dikkat geliştirme, çocuğun konsantrasyonu, evde çalışma döngüsü, yürütücü işlevler, montessori kış etkinlikleri, çocuğu bölmemek, evde montessori uygulama]
 sss:

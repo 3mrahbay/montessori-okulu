@@ -8,7 +8,7 @@ yas: "1,5–6 yaş"
 okuma_dk: 6
 tarih: '2026-12-26'
 saat: '10:00'
-onay: false
+onay: true
 kisa_cevap: "Montessori'ye göre çocuğun özgürlüğünün sınırı, birlikte yaşanan topluluğun ortak yararıdır: Başkasını incitmek ya da rahatsız etmek durdurulur, yararlı bir amaca yönelen etkinliğe izin verilir. Evde bunun karşılığı az sayıda ve olumlu cümlelerle söylenen kurallar, yalnızca kabul edilebilir seçeneklerin sunulduğu bir ortam ve bütün yetişkinlerin aynı kuralları tutarlı biçimde uygulamasıdır."
 anahtar: [sınırlar içinde özgürlük, montessori özgürlük ve disiplin, çocuğa sınır koymak, evde kurallar, montessori disiplin, olumlu dil çocuk, çocuğa hayır demek, tutarlı ebeveynlik]
 sss:

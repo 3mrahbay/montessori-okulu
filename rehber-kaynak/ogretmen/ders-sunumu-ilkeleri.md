@@ -8,7 +8,7 @@ yas: "3–6 yaş"
 okuma_dk: 6
 tarih: '2026-12-22'
 saat: '10:00'
-onay: false
+onay: true
 kisa_cevap: "Montessori'ye göre bireysel bir ders kısa, sade ve nesnel olmalıdır. Öğretmen gereksiz sözcükleri ayıklar, hareketleri yavaş ve tek tek gösterir, dikkati kendine değil materyale çeker. Çocuk ilgilenmez ya da yanılırsa ders zorlanmaz; öğretmen hata yaptığını hissettirmeden materyali kaldırır ve başka bir gün yeniden dener."
 anahtar:
   - Montessori ders sunumu

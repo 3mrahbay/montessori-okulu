@@ -8,7 +8,7 @@ yas: "1–3 yaş"
 okuma_dk: 6
 tarih: '2026-12-24'
 saat: '10:00'
-onay: false
+onay: true
 kisa_cevap: "Montessori'ye göre hazırlanmış ortam düzenli, sade, güzel ve çocuğun boyuna göredir. Küçük çocuğun yatak odasında bu, az ama özenle seçilmiş eşya, alçak bir raf, her şeyin belli bir yeri ve çocuğun kendi başına kalkıp dolaşabileceği kadar güvenli bir oda demektir. 1 yaşından küçük bebeklerde ise önce Amerikan Pediatri Akademisi'nin güvenli uyku önerileri gelir."
 anahtar: [montessori yatak odası, montessori yer yatağı, çocuk odası düzenleme, hazırlanmış ortam evde, güvenli uyku, mobilya devrilmesi, çocuk uyku saatleri, montessori 1-3 yaş]
 sss:

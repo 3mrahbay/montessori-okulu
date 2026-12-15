@@ -8,7 +8,7 @@ yas: "3–6 yaş"
 okuma_dk: 6
 tarih: '2026-12-21'
 saat: '10:00'
-onay: false
+onay: true
 kisa_cevap: "Sessizlik oyunu, çocukların bir süre hiç kıpırdamadan ve ses çıkarmadan durduğu, ardından yetişkinin fısıltıyla adlarını tek tek çağırdığı bir Montessori etkinliğidir. Montessori bu oyunla çocukların hem işitmeyi inceltiğini hem de kendi hareketlerine hâkim olmayı çalıştığını anlatır. Evde birkaç dakikayla, ışıkları kısıp gözleri kapatarak başlayabilirsiniz."
 anahtar: [montessori sessizlik oyunu, silence game, çocukta öz denetim, dinleme becerisi, yürütücü işlevler, montessori duyusal eğitim, sakinleştirici etkinlik, evde montessori oyunu]
 sss:

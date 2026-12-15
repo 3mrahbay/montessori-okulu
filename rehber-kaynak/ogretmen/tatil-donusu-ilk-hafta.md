@@ -8,7 +8,7 @@ yas: "3–6 yaş"
 okuma_dk: 6
 tarih: '2026-12-25'
 saat: '10:00'
-onay: false
+onay: true
 kisa_cevap: "Tatil dönüşünde sınıfın bir süre dağınık görünmesi beklenen bir durumdur, normalleşmenin kaybolduğu anlamına gelmez. İlk hafta ortamı tatilden önceki düzeniyle karşılayın, büyük değişiklikleri erteleyin, çalışma zamanını kısa da olsa bölünmeden koruyun, temel kuralları kısa nezaket dersleriyle yeniden gösterin ve her gün birkaç dakika gözlem kaydı tutun."
 anahtar:
   - tatil dönüşü sınıf

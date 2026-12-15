@@ -8,7 +8,7 @@ yas: "3–6 yaş"
 okuma_dk: 6
 tarih: '2026-12-23'
 saat: '10:00'
-onay: false
+onay: true
 kisa_cevap: "Montessori'de nezaket ve incelik, sosyal davranışların sakin bir anda, kısa provalarla ve yetişkinin örnekliğiyle öğretilmesidir. Aile ziyaretlerinden önce evde selamlaşmayı, ikram almayı ya da kibarca geri çevirmeyi, sözü kesmeden beklemeyi iki üç dakikalık canlandırmalarla gösterin. Ziyaret sırasında hatırlatmaları kısa tutun ve çocuğu misafirlerin önünde düzeltmekten kaçının."
 anahtar: [montessori nezaket ve incelik, grace and courtesy, çocuğa görgü kuralları öğretmek, çocuk misafirlikte nasıl davranır, çocukta sosyal beceriler, aile ziyareti çocuk, montessori evde uygulama, çocuk selamlaşma]
 sss:
