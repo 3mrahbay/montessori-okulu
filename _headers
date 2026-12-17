@@ -10,3 +10,8 @@
   X-Robots-Tag: noindex
 /podcast/reels/*
   X-Robots-Tag: noindex
+
+/egp.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
+  X-Robots-Tag: noindex

@@ -6,7 +6,8 @@
     "ig_kullanici_id": "17841469391958037",
     "anahtar_bitis": "2027-02-13",
     "site_ureticileri": [
-      "podcast_uret.py"
+      "podcast_uret.py",
+      "egp_uret.py"
     ],
     "not": "Bir Reels yalnızca onay true, durum bekliyor ve zaman geçmişse paylaşılır. onay değerini yalnızca Emrah'ın açık onayıyla true yapın."
   },

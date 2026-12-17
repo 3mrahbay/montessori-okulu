@@ -1,0 +1,82 @@
+{
+ "surum": 2,
+ "site": "montessoriokulu.com",
+ "ad": "Montessori Okulu",
+ "guncelleme": "2026-12-17T13:54:34+03:00",
+ "icerikler": [
+  {
+   "kod": "ci-001",
+   "tur": "podcast",
+   "baslik": "Kelime Sayısı Değil, Karşılıklı Konuşma",
+   "ozet": "Çocuğun dil gelişiminde duyduğu kelime sayısından çok, konuşmanın gidip gelmesi önemli görünüyor. MIT ve Harvard'ın 2018 araştırması ve evde deneyebileceğiniz üç öneri.",
+   "kategori": "Montessori",
+   "yazar": "Emrah Bay",
+   "yayin": "2026-12-15T12:00:00+03:00",
+   "url": "https://montessoriokulu.com/podcast/kelime-sayisi-degil-karsilikli-konusma",
+   "gorsel": "https://montessoriokulu.com/podcast/kapak/cocugu-izle-001-kapak.png",
+   "ses_url": "https://montessoriokulu.com/podcast/ses/cocugu-izle-001-kelime-sayisi-degil-karsilikli-konusma.mp3",
+   "sure_sn": 265,
+   "podcast": "Çocuğu İzle Podcast"
+  },
+  {
+   "kod": "mo-emici-zihin",
+   "tur": "yazi",
+   "baslik": "Emici zihin: Çocuğunuz neden her şeyi bu kadar çabuk kapıyor?",
+   "ozet": "Montessori'nin emici zihin kavramı ne anlatır, 0–3 ve 3–6 yaşta nasıl değişir ve evdeki gündelik hayat bu dönemde neden bu kadar önemlidir?",
+   "kategori": "Gelişim",
+   "yazar": "Emrah Bay",
+   "url": "https://montessoriokulu.com/rehber/anne/emici-zihin",
+   "okuma_dk": 6
+  },
+  {
+   "kod": "mo-evde-gozlem",
+   "tur": "yazi",
+   "baslik": "Evde gözlem: Çocuğunuzu \"izlemeyi\" öğrenmek",
+   "ozet": "Montessori'nin eğitimin temeli saydığı gözlemi evde nasıl yaparsınız? Yorum katmadan not almak, neye bakmak ve gözlemden sonra ne değiştirmek.",
+   "kategori": "Ebeveynlik",
+   "yazar": "Emrah Bay",
+   "url": "https://montessoriokulu.com/rehber/anne/evde-gozlem",
+   "okuma_dk": 6
+  },
+  {
+   "kod": "mo-odul-yerine-icsel-motivasyon",
+   "tur": "yazi",
+   "baslik": "Çıkartma ve ödül yerine: İçsel motivasyonu destekleyen ev dili",
+   "ozet": "Çıkartma tabloları ve \"aferin\" neden beklenen etkiyi yapmayabilir? Araştırmalar ne diyor ve evde ödül yerine hangi cümleler kurulabilir?",
+   "kategori": "İletişim",
+   "yazar": "Emrah Bay",
+   "url": "https://montessoriokulu.com/rehber/anne/odul-yerine-icsel-motivasyon",
+   "okuma_dk": 6
+  },
+  {
+   "kod": "mo-hatadan-ogrenmek",
+   "tur": "yazi",
+   "baslik": "Hatadan öğrenmek: Montessori'de \"hata kontrolü\" ve evdeki karşılığı",
+   "ozet": "Montessori'de hata kontrolü nedir, yetişkin ne zaman susar ne zaman gösterir? Evde çocuğun kendi hatasını fark edebileceği bir ortam nasıl kurulur?",
+   "kategori": "Ev Ortamı",
+   "yazar": "Emrah Bay",
+   "url": "https://montessoriokulu.com/rehber/anne/hatadan-ogrenmek",
+   "okuma_dk": 6
+  },
+  {
+   "kod": "mo-okuma-yazmaya-ilk-adim",
+   "tur": "yazi",
+   "baslik": "Okuma yazmaya ilk adım: Ses oyunları ve zımpara harfler (3–6 yaş)",
+   "ozet": "Montessori'de okuma yazma harf adlarıyla değil seslerle başlar. Evde ses oyunları ve zımpara harflerle baskısız bir ilk adım nasıl atılır?",
+   "kategori": "Dil",
+   "yazar": "Emrah Bay",
+   "url": "https://montessoriokulu.com/rehber/anne/okuma-yazmaya-ilk-adim",
+   "okuma_dk": 6
+  },
+  {
+   "kod": "mo-kozmik-egitime-evden-baslamak",
+   "tur": "yazi",
+   "baslik": "Kozmik eğitime evden başlamak: Doğa, mevsimler ve \"her şey birbirine bağlı\" fikri",
+   "ozet": "Montessori'nin kozmik eğitimi nedir, 3–6 yaşta temeli nasıl atılır? Bitki bakımı, mevsim köşesi ve \"bu nereden geldi?\" sorusuyla evde ilk adımlar.",
+   "kategori": "Doğa",
+   "yazar": "Emrah Bay",
+   "url": "https://montessoriokulu.com/rehber/anne/kozmik-egitime-evden-baslamak",
+   "okuma_dk": 6
+  }
+ ]
+}
