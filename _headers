@@ -15,3 +15,6 @@
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=300
   X-Robots-Tag: noindex
+
+/podcast/ses/*
+  Access-Control-Allow-Origin: *
